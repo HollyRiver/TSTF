@@ -43,10 +43,10 @@ nohup python run_all.py --num_gpus=2 --num_process=8 &
 ├── data/     # M4 소스 + 7개 타겟 데이터셋
 ├── main/     # [레거시] 원저자 측 TF/Keras 코드 (참고용)
 └── torch/    # [본인 작업] PyTorch 재구현
-    ├── run_all.py        # 멀티 GPU 실험 오케스트레이션
-    ├── pretraining.py    # M4 사전학습
+    ├── run_all.py                             # 멀티 GPU 실험 오케스트레이션
+    ├── pretraining.py                         # M4 사전학습
     ├── trTFTF.py / trTFLSTM.py / trTFMLP.py   # 어댑터 헤드 전이학습
     ├── trPatchTST.py / Scratch*.py            # 비교군
-    ├── result_agg.ipynb  # 앙상블 집계
-    └── ISSUE.ipynb       # 원본 코드 오류 분석 기록
+    ├── result_agg.ipynb                       # 앙상블 집계
+    └── ISSUE.ipynb                            # 원본 코드 오류 분석 기록
 ```
